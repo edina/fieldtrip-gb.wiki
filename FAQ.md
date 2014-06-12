@@ -1,6 +1,6 @@
 ### Fieldtrip GB doesn't show up in Google Play
 
-**Warning**: using an unsupported device with Fieldtrip GB maybe result in instability.
+**Warning**: using an unsupported device with Fieldtrip GB may result in instability.
 
 * Ensure _Unknown sources_ is selected (e.g _Settings -> Applications_) to allow installation of non-Market applications.
 
