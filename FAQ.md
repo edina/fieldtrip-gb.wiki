@@ -1,0 +1,7 @@
+### Fieldtrip GB doesn't show up in Google Play
+
+**Warning**: using an unsupported version of Fieldtrip GB maybe result in instability.
+
+* Ensure _Unknown sources_ is selected (e.g _Settings -> Applications_) to allow installation of non-Market applications.
+
+* In the android browser goto [http://fieldtripgb.edina.ac.uk/releases/1.3.2/FieldTripGB.apk](http://fieldtripgb.edina.ac.uk/releases/1.3.2/FieldTripGB.apk)
