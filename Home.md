@@ -1,1 +1,2 @@
-Welcome to the fieldtrip-gb wiki!
+[FAQ](faq)
+[Regression](Regression)
