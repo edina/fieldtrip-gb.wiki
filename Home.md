@@ -1,2 +1,3 @@
 [FAQ](faq)
-[Regression](Regression)
+
+[Regression](Regression-Testing)
